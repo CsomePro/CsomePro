@@ -13,7 +13,7 @@ Csome — Ph.D. student @ UCAS, B.Sc. @ SCNU
 csome@blog:~$ cat research.md
 Linux kernel security & exploitation · occasionally symmetric cryptanalysis
   • CCS '25   MetaXploit: exploiting "unexploitable" kernel bugs via Control Metadata Fields
-  • CHES '26  memory-time costs of k-tree preimage attacks on incremental hashes
+  • FSE / ToSC '26  memory-time costs of k-tree preimage attacks on incremental hashes
 
 csome@blog:~$ systemctl status music
 ● netease-cloud-music.service — active (running)
